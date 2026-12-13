@@ -1,0 +1,8 @@
+本仓库的文档与模板（docs/ 与 templates/ 目录，以及 README.md）采用
+Creative Commons Attribution 4.0 International（CC BY 4.0）许可。
+
+你可以复制、翻译、改编、商用，只要保留出处指向本仓库。
+
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+
+checks/ 目录下的脚本采用 MIT 许可，见根目录 LICENSE。

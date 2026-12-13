@@ -1,0 +1,22 @@
+# 永不提交
+.private/
+*.key
+*.pem
+*.env
+
+# 个人资料与大文件
+*.docx
+*.pdf
+*.mp4
+*.mov
+*.zip
+cards/
+01-study/
+05-finance/
+07-connections/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
