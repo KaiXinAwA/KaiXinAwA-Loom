@@ -70,7 +70,7 @@ switch ($Mode) {
     'staged'   { $files = & git diff --cached --name-only --diff-filter=ACM 2>$null }
     'worktree' { $files = & git status --porcelain 2>$null | ForEach-Object { $_.Substring(3).Trim('"') } }
     'repo'     { $files = & git ls-files 2>$null }
-    'paths'    { $files = $Path }
+    'paths'    { $files = $Path | ForEach-Object { $_ -split ',' } }
 }
 $files = @($files | Where-Object { $_ } | ForEach-Object { $_.Trim() } | Select-Object -Unique)
 
