@@ -20,3 +20,6 @@ cards/
 Thumbs.db
 .vscode/
 .idea/
+
+# 本地发布闸门的配置与脚本副本（不进仓库）
+.guard/
